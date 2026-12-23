@@ -1,0 +1,23 @@
+# IDE and OS files
+.DS_Store
+.idea/
+.vscode/
+*.iml
+
+# Android and Gradle
+.gradle/
+**/build/
+local.properties
+
+# Xcode
+DerivedData/
+*.xcuserstate
+xcuserdata/
+*.xccheckout
+*.moved-aside
+*.xcuserdatad/
+
+# Swift Package Manager
+.build/
+Packages/
+
