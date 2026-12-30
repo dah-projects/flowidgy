@@ -33,10 +33,16 @@ Outstanding iOS validation does not block Android development.
 - [ ] Record ordered route points.
 - [ ] Calculate walking distance.
 - [ ] Handle inaccurate or invalid location updates.
+- [ ] Prevent GPS drift from accumulating distance while stationary.
+- [ ] Handle temporary GPS signal loss and recovery.
+- [ ] Prevent distance accumulation while paused.
+- [ ] Start a new route segment after resuming an activity.
 - [ ] Support background tracking using native Android capabilities.
 - [ ] Provide an ongoing tracking notification.
 - [ ] Handle GPS unavailability and permission changes.
+- [ ] Release location resources when tracking stops.
 - [ ] Verify tracking with the screen locked.
+- [ ] Verify tracking while the application UI is closed.
 
 ## Phase 3 — Active activity persistence and recovery
 
@@ -45,6 +51,10 @@ Outstanding iOS validation does not block Android development.
 - [ ] Preserve distance and duration information.
 - [ ] Recover interrupted activities safely.
 - [ ] Prevent duplicate sessions and records.
+- [ ] Handle device restarts and interrupted activities safely.
+- [ ] Prevent route connections across untracked periods.
+- [ ] Handle incomplete or corrupted activity data safely.
+- [ ] Verify paused activity recovery.
 - [ ] Verify behavior after unexpected process termination.
 
 ## Phase 4 — Android widgets and lock screen
@@ -56,6 +66,11 @@ Outstanding iOS validation does not block Android development.
 - [ ] Display live distance and active duration.
 - [ ] Add notification activity controls.
 - [ ] Support lock screen monitoring and interaction where allowed.
+- [ ] Handle missing permissions when starting from a widget.
+- [ ] Support activity controls without opening the application wherever
+  Android permits.
+- [ ] Minimize unnecessary widget refreshes and battery consumption.
+- [ ] Restore widget state after application or device restarts.
 - [ ] Keep application, widget, and notification state synchronized.
 - [ ] Validate the complete interaction flow on a physical device.
 
@@ -65,6 +80,8 @@ Outstanding iOS validation does not block Android development.
 - [ ] Implement a minimal activity history screen.
 - [ ] Implement a basic activity details screen.
 - [ ] Display distance, duration, and activity timestamps.
+- [ ] Allow users to delete individual recorded activities.
+- [ ] Require confirmation before permanently deleting an activity.
 - [ ] Verify history survives application and device restarts.
 
 ## Phase 6 — Maps and route visualization
