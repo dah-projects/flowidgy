@@ -39,6 +39,20 @@ pause does not contribute to distance. Resuming starts a new route segment so
 the route does not connect across a pause. Stopping finalizes the activity
 consistently, including when stopping from Paused.
 
+## Time and duration handling
+
+Use a monotonic time source for active duration calculations. Use wall-clock
+timestamps for recording when activities start and end.
+
+Duration calculations must remain independent of UI refresh intervals, system
+clock adjustments, and time zone changes.
+
+Paused periods must be excluded from active duration. Timing must remain
+accurate while the screen is locked or the application is in the background.
+
+Account for monotonic time resets during device restarts when recovering
+interrupted activities.
+
 ## Android background tracking
 
 Use appropriate native location and foreground-service capabilities to
