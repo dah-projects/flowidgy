@@ -1,8 +1,9 @@
 # Flowidgy
 
-Flowidgy is a lightweight, privacy-first, native GPS activity tracker for
-Android and iOS. The project is local-first: no accounts, backend, analytics,
-or cloud services.
+Flowidgy is a lightweight, privacy-first, native walking tracker. Android is
+the active development platform; iOS functional development will follow after
+Android is complete and validated. The project is local-first: no accounts,
+backend, analytics, or cloud services.
 
 ## Project layout
 
@@ -11,7 +12,8 @@ or cloud services.
 - `docs/` — Shared architecture and development roadmap.
 
 Both apps currently show a simple Flowidgy placeholder screen. Tracking,
-widgets, maps, and persistence are intentionally not implemented yet.
+widgets, maps, and persistence are intentionally not implemented yet. The
+first functional phases target Android; iOS remains a scaffold.
 
 ## Run the apps
 
@@ -39,4 +41,4 @@ before making changes.
 The initial app scaffolding could not be built in this environment: Gradle
 could not resolve the Android Gradle plugin, and Xcode/SwiftUI are unavailable
 on this Linux host. The iOS app must be built on macOS with Xcode. See the
-roadmap for the first functional milestone.
+roadmap for Android's phased functional development and the deferred iOS phase.
