@@ -40,6 +40,9 @@
   changes, and process termination. Prevent duplicate sessions, avoid
   unnecessary location requests or polling, release unused resources, and
   respect Android background-execution restrictions.
+- Use appropriate time sources for elapsed duration calculations. Do not rely
+  on UI refresh intervals, polling frequency, or wall-clock changes for
+  tracking accuracy.
 - Keep activity and location data on-device. Do not add accounts, backend
   services, analytics, advertising, or cloud synchronization.
 - Request only permissions required by implemented functionality. Do not log
