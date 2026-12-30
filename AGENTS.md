@@ -22,6 +22,9 @@
   single authoritative source for tracking state.
 - Add architecture layers, abstractions, interfaces, modules, or design
   patterns only when a concrete need justifies them.
+- Prefer a small number of cohesive files over excessive file fragmentation.
+  Do not introduce generic or reusable solutions for a single concrete use
+  case.
 - Avoid unnecessary comments and boilerplate; explain non-obvious decisions.
 
 ## Dependencies, reliability, and privacy
