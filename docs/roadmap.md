@@ -18,7 +18,11 @@ Outstanding iOS validation does not block Android development.
 - [ ] Implement activity state management.
 - [ ] Support start, pause, resume, and stop.
 - [ ] Prevent multiple simultaneous activities.
+- [ ] Handle invalid and repeated activity commands safely.
 - [ ] Implement active duration calculation.
+- [ ] Exclude paused time from active duration.
+- [ ] Preserve tracking state across UI configuration changes.
+- [ ] Ensure duration calculations are independent of UI refresh intervals.
 - [ ] Provide minimal application controls.
 - [ ] Add automated tests for state transitions and duration.
 
