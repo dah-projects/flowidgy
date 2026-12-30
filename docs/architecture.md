@@ -39,6 +39,14 @@ pause does not contribute to distance. Resuming starts a new route segment so
 the route does not connect across a pause. Stopping finalizes the activity
 consistently, including when stopping from Paused.
 
+Activity commands must be handled consistently regardless of whether they
+originate from the application, a widget, or a notification.
+
+Concurrent or repeated commands must not create duplicate activities, duplicate
+tracking resources, or inconsistent state.
+
+Tracking state changes must be reflected across all interaction surfaces.
+
 ## Time and duration handling
 
 Use a monotonic time source for active duration calculations. Use wall-clock
@@ -62,6 +70,17 @@ tracking notification where required. Balance location accuracy and battery
 use, avoid unnecessary updates while idle or paused, and handle unavailable
 GPS or revoked permissions gracefully. Android cannot guarantee uninterrupted
 tracking in every condition; the app must not promise otherwise.
+
+### Resource management
+
+Tracking resources should only remain active when required.
+
+Stop unnecessary location updates while paused, release tracking resources
+when an activity ends, and avoid continuous background execution when no
+activity is active.
+
+Widget and notification updates should minimize unnecessary processing and
+battery consumption.
 
 ## GPS accuracy and route integrity
 
