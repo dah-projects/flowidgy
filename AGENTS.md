@@ -20,6 +20,9 @@
   that follows repository conventions.
 - Keep business rules and calculations independent of presentation, with a
   single authoritative source for tracking state.
+- UI components, widgets, and notifications must observe and interact with the
+  same authoritative tracking state. Do not duplicate business logic across
+  interaction surfaces.
 - Add architecture layers, abstractions, interfaces, modules, or design
   patterns only when a concrete need justifies them.
 - Prefer a small number of cohesive files over excessive file fragmentation.
