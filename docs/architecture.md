@@ -63,6 +63,22 @@ use, avoid unnecessary updates while idle or paused, and handle unavailable
 GPS or revoked permissions gracefully. Android cannot guarantee uninterrupted
 tracking in every condition; the app must not promise otherwise.
 
+## GPS accuracy and route integrity
+
+Prioritize realistic walking distance and route accuracy.
+
+- Evaluate location accuracy before accepting route points.
+- Reject invalid, outdated, or implausible location updates.
+- Minimize distance accumulation caused by stationary GPS drift.
+- Preserve the chronological order of accepted location points.
+- Avoid connecting route segments across pauses, tracking interruptions, or
+  significant GPS signal loss.
+- Calculate distance using accepted location points within continuous route
+  segments.
+- Balance location accuracy, update frequency, and battery usage.
+
+Avoid hardcoding filtering thresholds without practical validation.
+
 ## State persistence and recovery
 
 Keep the concepts of current in-memory tracking state, persisted active
