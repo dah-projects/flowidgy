@@ -11,6 +11,9 @@
   issue before making changes.
 - Implement only what the issue requires and what the current roadmap phase
   allows. Do not add speculative or future functionality.
+- If an issue is ambiguous or conflicts with existing documentation, prefer
+  the smallest implementation that satisfies the stated requirements. Document
+  assumptions in the pull request instead of silently expanding the scope.
 - Keep pull requests small, focused, and independently reviewable. Avoid
   unrelated refactoring, formatting, and cleanup.
 
